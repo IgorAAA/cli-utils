@@ -1,6 +1,6 @@
 [workspace]
 
-members = []
+members = ["http-filters/filter-n-params","http-filters/https-filter-from-file"]
 
 resolver = "3"
 
